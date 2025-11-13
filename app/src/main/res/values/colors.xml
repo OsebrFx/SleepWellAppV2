@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#667EEA</color>
+    <color name="primary_variant">#764BA2</color>
+    <color name="primary_dark">#4A7BA7</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#7ED4C1</color>
+    <color name="secondary_variant">#5FBDA8</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F5F9FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7A8B9C</color>
+    <color name="text_tertiary">#A0A8B5</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#7ED4C1</color>
+    <color name="error">#E67E73</color>
+    <color name="success">#7ED321</color>
+    <color name="warning">#F2C94C</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_blue">#4A90E2</color>
+    <color name="chart_light_blue">#7EC8E3</color>
+    <color name="chart_green">#7ED321</color>
+    <color name="chart_yellow">#F2C94C</color>
+    <color name="chart_red">#E67E73</color>
+
+    <!-- Other -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
